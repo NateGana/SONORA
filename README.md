@@ -1,5 +1,7 @@
 # WIRED — Inside the Sound
 
+CHECK IT HERE: https://nategana.github.io/SONORA/
+
 An interactive educational website about how wired earphones work. It explains the signal path from device to ear, lets you explore earphone anatomy, and includes a listening simulator that generates test tones through the Web Audio API so you can test your own wired earphones.
 
 ## Features
