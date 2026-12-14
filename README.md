@@ -37,4 +37,4 @@ Extract the ZIP, open the `WIRED` folder in VS Code and launch `index.html` with
 - Very low tones (40 Hz) may be barely audible on small earphone drivers; this is a hardware limit.
 - Hotspots on the anatomy diagram are positioned by percentage and can sit close together on very small screens.
 
-On progress
+
