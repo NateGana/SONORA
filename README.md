@@ -11,16 +11,6 @@ An interactive educational website about how wired earphones work. It explains t
 - Frequency guide, wired vs. wireless comparison, 10-question quiz
 - Light/dark theme (saved in localStorage), responsive layout, mobile menu
 
-## Folder structure
-```
-WIRED/
-├── index.html
-├── css/style.css
-├── js/ app.js, audio-simulator.js, waveform.js, quiz.js, theme.js
-├── assets/images/earphones.svg
-├── assets/icons/logo.svg
-└── README.md
-```
 
 ## How to run
 Extract the ZIP, open the `WIRED` folder in VS Code and launch `index.html` with Live Server, or simply double-click `index.html`. The Inter font loads from Google Fonts when online and falls back to the system font offline.
