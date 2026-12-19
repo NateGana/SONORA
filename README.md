@@ -1,4 +1,6 @@
-# WIRED — Inside the Sound
+# WIRED 
+
+Inside the Sound
 
 CHECK IT HERE: https://nategana.github.io/SONORA/
 
